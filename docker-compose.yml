@@ -1,0 +1,9 @@
+services:
+  terraform:
+    image: hashicorp/terraform:latest
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
+    env_file:
+      - .env
+    entrypoint: ["terraform"]
